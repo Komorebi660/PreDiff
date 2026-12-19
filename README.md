@@ -1,16 +1,14 @@
-# PreDiff
+# PreDiff: Preference Diffusion for Sequential Recommendation
 
 This is the official implementation for our paper ["PreDiff: Sequential Recommendation by Denoising Preference Distributions"](https://openreview.net/pdf?id=pzpHoCx0Yr). PreDiff is a distribution-space diffusion model for sequential recommendation that denoises item preference distributions rather than item embeddings. Its central idea is to better preserve the fine-grained ranking signals that embedding-space noise can erase early. The key innovations are:
 - **Ranking-preserving diffusion**. Add independent noise to each item's preference score, avoiding the additional ranking degradation caused by similarities between item embeddings (Theorem 1 in the paper).
 - **Distribution-Guided Sparse Projection**. Sample items according to the noisy preference distribution and aggregate their embeddings, recovering semantic relationships while filtering out low-relevance noise.
 - **Similarity-based soft targets**. Combines the observed next item with information about similar items, providing richer supervision for learning rankings within the relevant item neighborhood.
 
-
 <div align="center">
   <img src="asserts/architecture.png" width="700"/>
   <p><em>PreDiff Architecture.</em></p>
 </div>
-
 
 
 ## 🛠️ Setup
