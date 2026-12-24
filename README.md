@@ -6,8 +6,8 @@ This is the official implementation for our paper ["PreDiff: Sequential Recommen
 - **Similarity-based soft targets**. Combines the observed next item with information about similar items, providing richer supervision for learning rankings within the relevant item neighborhood.
 
 <div align="center">
-  <img src="asserts/architecture.png" width="700"/>
-  <p><em>PreDiff Architecture.</em></p>
+  <img src="assets/architecture.png" width="700"/>
+  <p><em>PreDiff Architecture</em></p>
 </div>
 
 
@@ -31,7 +31,7 @@ Download and prepare the datasets by running the following commands:
 cd data && bash download.sh beauty toys ml1m ml25m && cd ..
 ```
 
-This downloads raw data from official sources and preprocesses them into `.pickle` files required for training and evaluation.
+This will download raw data from official sources and preprocess them into `.pickle` files required for training and evaluation.
 
 
 ## 🚀 Run Evaluation
